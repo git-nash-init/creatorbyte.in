@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fredoka, DM_Sans } from "next/font/google";
 import "./globals.css";
 import RevealObserver from "@/components/RevealObserver";
+import { TimeMachineScroll } from "@/components/TimeMachineScroll";
 
 const fredoka = Fredoka({
   variable: "--font-fredoka",
@@ -38,6 +39,7 @@ export default function RootLayout({
         </noscript>
       </head>
       <body className="min-h-full flex flex-col">
+        <TimeMachineScroll />
         <RevealObserver />
         {children}
       </body>
